@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gustavo Fernández Calvi · Backend developer</title>
+<meta name="description" content="Backend developer and Information Systems Engineering student at UTN FRRe. Java, Spring Boot, Python and PostgreSQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#canales" data-i18n="skip">Skip to projects</a>
+
+<header class="top">
+  <span class="brand">gustavoffc</span>
+  <nav aria-label="Sections">
+    <a href="#canales" data-i18n="nav.projects">Projects</a>
+    <a href="#experiencia" data-i18n="nav.experience">Experience</a>
+    <a href="#cursada" data-i18n="nav.coursework">Coursework</a>
+    <a href="#contacto" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <button class="lang" type="button" aria-label="Cambiar a español" data-lang-toggle>ES</button>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Gustavo<br>Fernández Calvi</h1>
+    <p class="lede" data-i18n="hero.lede">I build backend services and data systems in Java and Python while studying Information Systems Engineering at UTN FRRe, Argentina. When I'm not writing code, I'm usually behind a mixing desk running sound and video for live events.</p>
+    <div class="meters" aria-hidden="true">
+      <span style="--l:.92"></span><span style="--l:.74"></span><span style="--l:.86"></span><span style="--l:.58"></span><span style="--l:.81"></span><span style="--l:.66"></span><span style="--l:.95"></span><span style="--l:.7"></span>
+    </div>
+    <p class="hero-links">
+      <a class="btn" href="#canales" data-i18n="hero.cta">See the projects</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/fernandezcalvi/" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/gustavoffc" rel="noopener">GitHub</a>
+    </p>
+  </section>
+
+  <section id="canales" class="desk" aria-labelledby="t-canales">
+    <div class="sec-head">
+      <h2 id="t-canales" data-i18n="desk.title">Projects on the desk</h2>
+      <p data-i18n="desk.help">Each channel is a project, newest on the left. Press <b>Solo</b> to hear one out.</p>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span class="led b"></span><span data-i18n="legend.backend">Backend &amp; APIs</span>
+      <span class="led a"></span><span data-i18n="legend.algo">Algorithms &amp; systems</span>
+      <span class="led g"></span><span data-i18n="legend.design">Analysis &amp; design</span>
+    </div>
+    <ol class="strips">
+      <li class="strip b">
+        <span class="ch">1</span>
+        <h3>M3 · Drivers &amp; vehicles</h3>
+        <p class="tech">Java 21 · Spring Boot · PostgreSQL</p>
+        <span class="fader" style="--f:.85" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d1">Solo</button>
+        <div class="detail" id="d1" hidden>
+          <p data-i18n="p1">My user story in the course-wide mobility platform: drivers check whether they are cleared to work, and other services query it in batch. Hexagonal architecture, business rules in the domain, 31 tests.</p>
+          <a href="https://github.com/gustavoffc/desarrollo-de-software-2026" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip a">
+        <span class="ch">2</span>
+        <h3 data-i18n="t2">Mineral rescue</h3>
+        <p class="tech">Python · greedy · backtracking · DP</p>
+        <span class="fader" style="--f:.7" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d2">Solo</button>
+        <div class="detail" id="d2" hidden>
+          <p data-i18n="p2">A drone crosses an asteroid with limited battery. The same problem solved three ways, with tests proving backtracking and dynamic programming reach the same optimum.</p>
+          <a href="https://github.com/gustavoffc/rescate-minerales-algoritmos" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip g">
+        <span class="ch">3</span>
+        <h3>SquatGym</h3>
+        <p class="tech">IEEE 830 · UML · HTML/CSS/JS</p>
+        <span class="fader" style="--f:.62" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d3">Solo</button>
+        <div class="detail" id="d3" hidden>
+          <p data-i18n="p3">A two-branch gym, from requirements spec to design: domain model, use case realizations, Facade and State patterns, and a clickable prototype with PDF reports.</p>
+          <a href="https://github.com/gustavoffc/squatgym-analisis-y-diseno" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip a">
+        <span class="ch">4</span>
+        <h3 data-i18n="t4">Memory &amp; CPU simulator</h3>
+        <p class="tech">Python · Best-Fit · SRTF</p>
+        <span class="fader" style="--f:.78" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d4">Solo</button>
+        <div class="detail" id="d4" hidden>
+          <p data-i18n="p4">Fixed-partition memory with Best-Fit and preemptive SRTF scheduling, step by step in the terminal. Invariants checked on every tick across 300 random batches.</p>
+          <a href="https://github.com/gustavoffc/simulador-memoria-srtf" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip a">
+        <span class="ch">5</span>
+        <h3 data-i18n="t5">JSON → HTML interpreter</h3>
+        <p class="tech">Python · PLY · Tkinter</p>
+        <span class="fader" style="--f:.66" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d5">Solo</button>
+        <div class="detail" id="d5" hidden>
+          <p data-i18n="p5">Lexer, hand-written LALR grammar and semantic checks for a JSON schema, translated to HTML while parsing. Desktop GUI, CLI mode and CI.</p>
+          <a href="https://github.com/gustavoffc/tpi-ssl-2025" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip a">
+        <span class="ch">6</span>
+        <h3 data-i18n="t6">Dynamic repulsor game</h3>
+        <p class="tech">Smalltalk · Pharo · Spec 2</p>
+        <span class="fader" style="--f:.55" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d6">Solo</button>
+        <div class="detail" id="d6" hidden>
+          <p data-i18n="p6">Two players on a board of rotating arrows. Object model and multi-screen UI in Pharo, plus the Python prototype we used to validate the rules.</p>
+          <a href="https://github.com/gustavoffc/paradigmas-de-programacion" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="experiencia" class="exp" aria-labelledby="t-exp">
+    <h2 id="t-exp" data-i18n="exp.title">Experience</h2>
+    <dl>
+      <div><dt>FlyRank AI <span data-i18n="exp.1.when">· Jun–Oct 2026 · remote</span></dt><dd data-i18n="exp.1">Backend AI engineering intern: automation and data pipelines, token and cost analysis of LLM integrations, documentation of agent workflows.</dd></div>
+      <div><dt data-i18n="exp.2.t">Systems &amp; data administration</dt><dd data-i18n="exp.2">Since 2024 I keep a scheduling system for a medical practice running: deployments, backups and database health.</dd></div>
+      <div><dt data-i18n="exp.3.t">Live events, sound and video</dt><dd data-i18n="exp.3">Since 2021, freelance: mixing desks, signal routing and network troubleshooting where nothing can go down mid-show.</dd></div>
+    </dl>
+  </section>
+
+  <section id="cursada" class="course" aria-labelledby="t-course">
+    <h2 id="t-course" data-i18n="course.title">Coursework archive</h2>
+    <p data-i18n="course.help">Everything from university that is worth keeping, by year. Group work is credited to its team, and personal data is removed.</p>
+    <table>
+      <thead><tr><th data-i18n="th.year">Year</th><th data-i18n="th.subject">Subject</th><th data-i18n="th.repo">Repository</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td data-i18n="s.aed">Algorithms &amp; data structures</td><td><a href="https://github.com/gustavoffc/algoritmos-y-estructuras-de-datos">algoritmos-y-estructuras-de-datos</a></td></tr>
+        <tr><td>2</td><td data-i18n="s.ssl">Syntax &amp; semantics of languages</td><td><a href="https://github.com/gustavoffc/tpi-ssl-2025">tpi-ssl-2025</a></td></tr>
+        <tr><td>2</td><td data-i18n="s.so">Operating systems</td><td><a href="https://github.com/gustavoffc/simulador-memoria-srtf">simulador-memoria-srtf</a></td></tr>
+        <tr><td>2</td><td data-i18n="s.pp">Programming paradigms</td><td><a href="https://github.com/gustavoffc/paradigmas-de-programacion">paradigmas-de-programacion</a></td></tr>
+        <tr><td>2–3</td><td data-i18n="s.ads">Systems analysis &amp; design</td><td><a href="https://github.com/gustavoffc/squatgym-analisis-y-diseno">squatgym-analisis-y-diseno</a></td></tr>
+        <tr><td>3</td><td data-i18n="s.ctda">Complexity &amp; algorithm design</td><td><a href="https://github.com/gustavoffc/rescate-minerales-algoritmos">rescate-minerales-algoritmos</a></td></tr>
+        <tr><td>3</td><td data-i18n="s.dds">Software development</td><td><a href="https://github.com/gustavoffc/desarrollo-de-software-2026">desarrollo-de-software-2026</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="stack" aria-labelledby="t-stack">
+    <h2 id="t-stack" data-i18n="stack.title">What I work with</h2>
+    <ul>
+      <li><b>Java 21</b> · Spring Boot · Spring Security · JPA</li>
+      <li><b>Python</b> · FastAPI · Flask · Django · pytest</li>
+      <li><b>SQL</b> · PostgreSQL · MySQL · Flyway</li>
+      <li><b>Docker</b> · Compose · Linux · Git</li>
+      <li data-i18n="stack.arch"><b>Architecture</b> · hexagonal · REST · OpenAPI</li>
+      <li data-i18n="stack.ai"><b>AI</b> · MCP · RAG · LLM APIs</li>
+    </ul>
+  </section>
+
+  <section id="contacto" class="contact" aria-labelledby="t-contact">
+    <h2 id="t-contact" data-i18n="contact.title">Let's talk</h2>
+    <p data-i18n="contact.p">I'm looking for backend roles and internships. The fastest way to reach me is LinkedIn.</p>
+    <p class="hero-links"><a class="btn" href="https://www.linkedin.com/in/fernandezcalvi/" rel="noopener" data-i18n="contact.cta">Message me on LinkedIn</a></p>
+  </section>
+</main>
+
+<footer><p data-i18n="footer">Built by hand with HTML, CSS and a little JavaScript.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
