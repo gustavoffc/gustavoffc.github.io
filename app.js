@@ -31,6 +31,7 @@ const ES = {
   "s.aed": "Algoritmos y Estructuras de Datos", "s.ssl": "Sintaxis y Semántica de los Lenguajes", "s.so": "Sistemas Operativos",
   "s.pp": "Paradigmas de Programación", "s.ads": "Análisis y Diseño de Sistemas", "s.ctda": "Complejidad y Técnicas de Diseño de Algoritmos",
   "s.dds": "Desarrollo de Software",
+  "s.mat": "Material de estudio: laboratorios, informes y apuntes",
   "stack.title": "Con qué trabajo",
   "stack.arch": "<b>Arquitectura</b> · hexagonal · REST · OpenAPI",
   "stack.ai": "<b>IA</b> · MCP · RAG · APIs de LLM",
