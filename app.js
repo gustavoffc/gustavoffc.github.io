@@ -8,6 +8,8 @@ const ES = {
   "desk.help": "Cada canal es un proyecto, del más nuevo a la izquierda. Tocá <b>Solo</b> para escuchar uno.",
   "legend.backend": "Backend y APIs", "legend.algo": "Algoritmos y sistemas", "legend.design": "Análisis y diseño",
   "open": "Abrir repositorio",
+  "try": "Probarlo online",
+  "p0": "Un IDE web que hice para que mis compañeros practiquen el pseudocódigo de la materia: intérprete con ejecución paso a paso, inspector de variables, archivos Excel y listas enlazadas dibujadas sobre un heap simulado.",
   "p1": "Mi historia de usuario en la plataforma de movilidad que construyó todo el curso: los conductores consultan si están habilitados para trabajar y otros servicios lo consultan por lotes. Arquitectura hexagonal, reglas de negocio en el dominio, 31 tests.",
   "t2": "Rescate de minerales",
   "p2": "Un dron cruza un asteroide con batería limitada. El mismo problema resuelto de tres formas, con tests que comprueban que backtracking y programación dinámica llegan al mismo óptimo.",

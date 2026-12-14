@@ -83,7 +83,7 @@ main > section { max-width: 68rem; margin: 0 auto; padding: 3.5rem 1.5rem; }
 
 .strips {
   list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: repeat(6, minmax(10.5rem, 1fr));
+  display: grid; grid-template-columns: repeat(7, minmax(10.5rem, 1fr));
   background: var(--panel);
   border: 1px solid var(--groove); border-radius: 10px;
   overflow-x: auto;
@@ -149,7 +149,7 @@ footer { max-width: 68rem; margin: 0 auto; padding: 2rem 1.5rem 3rem; color: var
   .top { flex-wrap: wrap; }
   .top nav { order: 3; width: 100%; margin-left: 0; }
   .lang { margin-left: auto; }
-  .strips { grid-template-columns: repeat(6, 78vw); scroll-snap-type: x mandatory; }
+  .strips { grid-template-columns: repeat(7, 78vw); scroll-snap-type: x mandatory; }
   .strip { scroll-snap-align: start; min-height: 22rem; }
 }
 @media (prefers-reduced-motion: reduce) {
