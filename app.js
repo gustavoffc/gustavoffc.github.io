@@ -20,6 +20,8 @@ const ES = {
   "p5": "Lexer, gramática LALR escrita a mano y validación semántica de un esquema JSON, traducido a HTML mientras se parsea. Interfaz de escritorio, modo consola y CI.",
   "t6": "Juego del repulsor dinámico",
   "p6": "Dos jugadores en un tablero de flechas que giran. Modelo de objetos e interfaz de varias pantallas en Pharo, más el prototipo en Python que usamos para validar las reglas.",
+  "p7": "Un analizador de espacio en disco para Windows que cualquiera puede bajar: escaneo multihilo que lee cerca de un millón de archivos en unos 30 segundos, un mapa de lo que ocupa espacio, buscador de duplicados y una limpieza que nunca toca carpetas esenciales. Modo oscuro, inglés y español.",
+  "download": "Descargar para Windows",
   "exp.title": "Experiencia",
   "exp.1.when": "· jun–oct 2026 · remoto",
   "exp.1": "Pasante de Backend AI Engineering: automatización y pipelines de datos, análisis de tokens y costos de integraciones con LLM, documentación de flujos con agentes.",
