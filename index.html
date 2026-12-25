@@ -42,7 +42,7 @@
   <section id="canales" class="desk" aria-labelledby="t-canales">
     <div class="sec-head">
       <h2 id="t-canales" data-i18n="desk.title">Projects on the desk</h2>
-      <p data-i18n="desk.help">Each channel is a project, newest on the left. Press <b>Solo</b> to hear one out.</p>
+      <p data-i18n="desk.help">Each channel is a project, newest first. Press <b>Solo</b> to hear one out.</p>
     </div>
     <div class="legend" aria-hidden="true">
       <span class="led b"></span><span data-i18n="legend.backend">Backend &amp; APIs</span>
@@ -52,6 +52,50 @@
     <ol class="strips">
       <li class="strip a">
         <span class="ch">1</span>
+        <h3 data-i18n="t8">Desktop mascot</h3>
+        <p class="tech">Python · Win32 API</p>
+        <span class="fader" style="--f:.97" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d9">Solo</button>
+        <div class="detail" id="d9" hidden>
+          <p data-i18n="p8">Five original chibi characters that live on your Windows desktop. They walk along your windows, you can grab and throw them, and they act out what is going on: heat, full memory, low battery. Click one and it names the program to blame. Drawn with code, no libraries.</p>
+          <a href="https://github.com/gustavoffc/mascota-de-escritorio" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip b">
+        <span class="ch">2</span>
+        <h3>Avisame</h3>
+        <p class="tech">Python · GitHub Actions · Telegram</p>
+        <span class="fader" style="--f:.74" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d10">Solo</button>
+        <div class="detail" id="d10" hidden>
+          <p data-i18n="p9">It messages you on Telegram when a product really drops in price, a Steam game reaches your price or a date is coming up. It ignores the crossed-out price and compares with what the store charged before. No server to maintain.</p>
+          <a href="https://github.com/gustavoffc/avisame" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip b">
+        <span class="ch">3</span>
+        <h3 data-i18n="t10">Clinic appointments</h3>
+        <p class="tech">Java 21 · Spring Boot · PostgreSQL</p>
+        <span class="fader" style="--f:.92" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d11">Solo</button>
+        <div class="detail" id="d11" hidden>
+          <p data-i18n="p10">Booking for a practice with a neurologist and a dermatologist. A database constraint makes double bookings impossible, and cancelled slots are offered to the waiting list automatically. The online demo simulates the backend in your browser.</p>
+          <a href="https://gustavoffc.github.io/turnos-consultorio/" data-i18n="try">Try it online</a> · <a href="https://github.com/gustavoffc/turnos-consultorio" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip a">
+        <span class="ch">4</span>
+        <h3>Apuntero</h3>
+        <p class="tech">Python · FastAPI · SQLite</p>
+        <span class="fader" style="--f:.8" aria-hidden="true"></span>
+        <button class="solo" type="button" aria-expanded="false" aria-controls="d12">Solo</button>
+        <div class="detail" id="d12" hidden>
+          <p data-i18n="p11">A search engine for study notes that runs on your own computer. It combines keywords and meaning, and opens the exact page of the PDF, Word or PowerPoint with your words highlighted. Measured on my own 2,071 files.</p>
+          <a href="https://github.com/gustavoffc/apuntero" data-i18n="open">Open repository</a>
+        </div>
+      </li>
+      <li class="strip a">
+        <span class="ch">5</span>
         <h3>Disk Balance</h3>
         <p class="tech">C# · .NET 8 · WPF</p>
         <span class="fader" style="--f:.95" aria-hidden="true"></span>
@@ -62,7 +106,7 @@
         </div>
       </li>
       <li class="strip a">
-        <span class="ch">2</span>
+        <span class="ch">6</span>
         <h3>UTN AED IDE</h3>
         <p class="tech">JavaScript · Python</p>
         <span class="fader" style="--f:.9" aria-hidden="true"></span>
@@ -73,7 +117,7 @@
         </div>
       </li>
       <li class="strip b">
-        <span class="ch">3</span>
+        <span class="ch">7</span>
         <h3>M3 · Drivers &amp; vehicles</h3>
         <p class="tech">Java 21 · Spring Boot · PostgreSQL</p>
         <span class="fader" style="--f:.85" aria-hidden="true"></span>
@@ -84,7 +128,7 @@
         </div>
       </li>
       <li class="strip a">
-        <span class="ch">4</span>
+        <span class="ch">8</span>
         <h3 data-i18n="t2">Mineral rescue</h3>
         <p class="tech">Python · greedy · backtracking · DP</p>
         <span class="fader" style="--f:.7" aria-hidden="true"></span>
@@ -95,7 +139,7 @@
         </div>
       </li>
       <li class="strip g">
-        <span class="ch">5</span>
+        <span class="ch">9</span>
         <h3>SquatGym</h3>
         <p class="tech">IEEE 830 · UML · HTML/CSS/JS</p>
         <span class="fader" style="--f:.62" aria-hidden="true"></span>
@@ -106,7 +150,7 @@
         </div>
       </li>
       <li class="strip a">
-        <span class="ch">6</span>
+        <span class="ch">10</span>
         <h3 data-i18n="t4">Memory &amp; CPU simulator</h3>
         <p class="tech">Python · Best-Fit · SRTF</p>
         <span class="fader" style="--f:.78" aria-hidden="true"></span>
@@ -117,7 +161,7 @@
         </div>
       </li>
       <li class="strip a">
-        <span class="ch">7</span>
+        <span class="ch">11</span>
         <h3 data-i18n="t5">JSON → HTML interpreter</h3>
         <p class="tech">Python · PLY · Tkinter</p>
         <span class="fader" style="--f:.66" aria-hidden="true"></span>
@@ -128,7 +172,7 @@
         </div>
       </li>
       <li class="strip a">
-        <span class="ch">8</span>
+        <span class="ch">12</span>
         <h3 data-i18n="t6">Dynamic repulsor game</h3>
         <p class="tech">Smalltalk · Pharo · Spec 2</p>
         <span class="fader" style="--f:.55" aria-hidden="true"></span>
