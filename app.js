@@ -2,7 +2,7 @@
 const ES = {
   "skip": "Saltar a los proyectos",
   "nav.projects": "Proyectos", "nav.experience": "Experiencia", "nav.coursework": "Facultad", "nav.contact": "Contacto",
-  "hero.lede": "Desarrollo servicios backend y sistemas de datos en Java y Python mientras estudio Ingeniería en Sistemas de Información en la UTN FRRe, Argentina. Cuando no estoy programando, suelo estar detrás de una consola manejando sonido y video en eventos en vivo.",
+  "hero.lede": "Desarrollo servicios backend y sistemas de datos en Java y Python mientras estudio Ingeniería en Sistemas de Información en la UTN FRRe, Argentina.",
   "hero.cta": "Ver los proyectos",
   "desk.title": "Proyectos en la consola",
   "desk.help": "Cada canal es un proyecto, empezando por el más nuevo. Tocá <b>Solo</b> para escuchar uno.",
@@ -33,8 +33,6 @@ const ES = {
   "exp.1": "Pasante de Backend AI Engineering: automatización y pipelines de datos, análisis de tokens y costos de integraciones con LLM, documentación de flujos con agentes.",
   "exp.2.t": "Administración de sistemas y datos",
   "exp.2": "Desde 2024 mantengo funcionando el sistema de turnos de un consultorio médico: despliegues, backups y salud de la base de datos.",
-  "exp.3.t": "Eventos en vivo, sonido y video",
-  "exp.3": "Desde 2021, como freelance: consolas, ruteo de señales y diagnóstico de red donde nada se puede caer en medio del show.",
   "course.title": "Archivo de la facultad",
   "course.help": "Todo lo de la facultad que vale la pena guardar, por año. Los trabajos grupales están acreditados a su equipo y sin datos personales.",
   "th.year": "Año", "th.subject": "Materia", "th.repo": "Repositorio",
